@@ -1,0 +1,39 @@
+.app-container {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+}
+
+.image-upload-container {
+  margin-top: 20px;
+}
+
+.file-input {
+  padding: 10px;
+  border: 2px solid #4CAF50;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.file-input:hover {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.result-container {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #f4f4f4;
+  border-radius: 5px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.result-container:hover {
+  transform: scale(1.05);
+}

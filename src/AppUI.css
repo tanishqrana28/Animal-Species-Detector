@@ -1,0 +1,167 @@
+/* General Styling */
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+  }
+  .background-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background-size: cover;
+    background-position: center;
+    transition: background-image 1s ease-in-out; /* Smooth transition */
+    opacity: 0.7   ;
+  }     
+
+  /* Navbar Link Styling */
+  .navbar-nav .nav-link {
+    color: white; /* Default text color */
+    font-weight: bold;
+    padding: 12px 50px; /* More spacing between links */
+    transition: color 0.3s ease-in-out, font-size 0.3s ease-in-out, background-color 0.3s ease-in-out;
+  }
+
+  /* Hover Effect */
+  .navbar-nav .nav-link:hover {
+      color: #ccb46c; /* Changes text color on hover */
+  }
+
+  /* Active Link Styling */
+  .navbar-nav .nav-link.active {
+      background-color: rgba(255, 255, 255, 0.3);
+      border-radius: 5px;
+  }
+
+  /* Active Link Styling */
+  .navbar-nav .nav-link.active {  
+      background-color: rgba(255, 255, 255, 0.3);
+      border-radius: 5px;
+  }
+  
+  /* Buttons */
+  .btn {
+    transition: all 0.3s ease-in-out;
+  }
+
+  .btn:hover {
+    transform: scale(1.05);
+  }
+  .btn-upload{
+    background-color: #0056b3;
+    color: #f5f0f0;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 8px 18px;
+    transition: all 0.3s ease-in-out;   
+    border: none;
+    transition: all 0.3s ease-in-out; 
+    width: 15%; /* Adjusts width to fit content */
+    max-width: 200px; /* Limits button width */
+    display: block; /* Centers the button */
+    margin: 0 auto; /* Centers horizontally */
+  }
+
+  .btn-upload:hover {
+    transform: scale(1.05);
+  }
+  /* Upload Section */
+  .card {
+    opacity: 0.85;
+    border-radius: 10px;
+    border: none;
+    max-width: 800px; /* Set a reasonable max width */
+    width: 90%; /* Responsive width */
+    margin: 0 auto; /* Center align */
+    margin-bottom: 50px;
+  }
+  
+  .card h3 {
+    font-weight: bold;
+    text-align: center;
+  }
+  
+  input[type="file"] {
+    border: 1px solid #ccc;
+    padding: 8px;
+    border-radius: 5px;
+  }
+  
+  /* Chatbox Styling */
+  .chat-box {
+    height: 200px;
+    overflow-y: auto;
+    background-color: #ffffff;
+    padding: 10px;
+    border-radius: 5px;
+  }
+  
+  .chat-box p {
+    padding: 8px;
+    border-radius: 10px;
+    display: inline-block;
+    max-width: 80%;
+  } 
+  
+  .preview-container {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    display: flex; /* Ensure it is visible */
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    margin: 10px auto;
+    overflow: hidden;
+  }
+
+  .preview-container img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      display: block; /* Ensure it doesn't collapse */
+  }
+
+
+  /* Drag & Drop Upload Section */
+  .dropzone {
+    border: 2px dashed #007bff;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    background-color: #f8f9fa;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .dropzone:hover {
+    background-color: #e9ecef;
+  }
+
+  .active-dropzone {
+    border-color: #28a745;
+    background-color: #d4edda;
+  }
+
+
+  .text-end p {
+    background-color: #d1ecf1;
+  }
+  
+  .text-start p {
+    background-color: #e2e3e5;
+  }
+  
+  /* Footer */
+  footer {
+    height: 40px;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    position: relative;
+    width: 100%;
+    bottom: 0;
+  }
+  
